@@ -9825,5 +9825,29 @@
   "proba": 35.7,
   "etoiles": 1,
   "result": "loss"
+ },
+ {
+  "date": "2026-12-03",
+  "event_id": "0c1ccc010b185ada698661a21316696c",
+  "championnat": "EPL",
+  "match": "Tottenham Hotspur – Fulham",
+  "side": "Over",
+  "pari": "Over 1.5 buts",
+  "cote": 1.26,
+  "proba": 77.2,
+  "etoiles": 2,
+  "result": "win"
+ },
+ {
+  "date": "2026-12-03",
+  "event_id": "0c1ccc010b185ada698661a21316696c",
+  "championnat": "EPL",
+  "match": "Tottenham Hotspur – Fulham",
+  "side": "Under",
+  "pari": "Under 3.5 buts",
+  "cote": 1.37,
+  "proba": 70.7,
+  "etoiles": 2,
+  "result": "win"
  }
 ]
