@@ -15873,5 +15873,29 @@
   "proba": 44.3,
   "etoiles": 3,
   "result": "win"
+ },
+ {
+  "date": "2026-12-17",
+  "event_id": "6e815b53c359fa20b673dc13f62a6ef5",
+  "championnat": "League 2",
+  "match": "Crewe Alexandra – Salford City",
+  "side": "Over",
+  "pari": "Over 1.5 buts",
+  "cote": 1.21,
+  "proba": 80.3,
+  "etoiles": 2,
+  "result": "win"
+ },
+ {
+  "date": "2026-12-17",
+  "event_id": "6e815b53c359fa20b673dc13f62a6ef5",
+  "championnat": "League 2",
+  "match": "Crewe Alexandra – Salford City",
+  "side": "Under",
+  "pari": "Under 3.5 buts",
+  "cote": 1.45,
+  "proba": 66.7,
+  "etoiles": 2,
+  "result": "win"
  }
 ]
