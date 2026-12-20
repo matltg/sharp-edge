@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-20",
+  "type": "evening",
+  "generated_at": "2026-12-20T19:45:44+01:00",
+  "picks": [
+    {
+      "sport": "⚽ Football",
+      "heure": "20h45",
+      "championnat": "Serie A - Italy",
+      "sport_key": "soccer_italy_serie_a",
+      "home_team": "Atalanta BC",
+      "away_team": "Napoli",
+      "event_id": "552b63b2a82982737926242c050629ef",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "21h00",
+      "championnat": "La Liga - Spain",
+      "sport_key": "soccer_spain_la_liga",
+      "home_team": "Deportivo La Coruña",
+      "away_team": "Real Madrid",
+      "event_id": "f39ad3b2d7ee539f8c661ce41b931a29",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "21h00",
+      "championnat": "La Liga 2 - Spain",
+      "sport_key": "soccer_spain_segunda_division",
+      "home_team": "CD Castellón",
+      "away_team": "Granada CF",
+      "event_id": "4ecd47d7e9602493f6177baab8226f98",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "20h00",
+      "championnat": "Dutch Eredivisie",
+      "sport_key": "soccer_netherlands_eredivisie",
+      "home_team": "PSV Eindhoven",
+      "away_team": "FC Zwolle",
+      "event_id": "64ebd69afb820c20cacf734c23e4325e",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "21h30",
+      "championnat": "Primeira Liga - Portugal",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "home_team": "Santa Clara",
+      "away_team": "Vitória SC",
+      "event_id": "dd2aa42799b26ee608f10caf910b2c74",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    }
+  ],
+  "grosses_cotes": {
+    "combine": null,
+    "simples": []
+  },
+  "yesterday": {
+    "date": "2026-12-19",
+    "resolved": [],
+    "grosses_cotes": {
+      "combine": null,
+      "simples": []
+    },
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "win_rate": null
+  }
+}
