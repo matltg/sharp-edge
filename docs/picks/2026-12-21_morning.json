@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-21",
+  "type": "morning",
+  "generated_at": "2026-12-21T10:36:48+01:00",
+  "picks": [
+    {
+      "sport": "⚽ Football",
+      "heure": "21h00",
+      "championnat": "EPL",
+      "sport_key": "soccer_epl",
+      "home_team": "Chelsea",
+      "away_team": "Aston Villa",
+      "event_id": "99bda48fd8bed04e7157ac15a1b50a9a",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "21h00",
+      "championnat": "La Liga - Spain",
+      "sport_key": "soccer_spain_la_liga",
+      "home_team": "Athletic Bilbao",
+      "away_team": "Real Betis",
+      "event_id": "757d17128db67ba3b3eb351149229ff8",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "20h30",
+      "championnat": "La Liga 2 - Spain",
+      "sport_key": "soccer_spain_segunda_division",
+      "home_team": "Celta Fortuna",
+      "away_team": "CD Eldense",
+      "event_id": "725bda00c218e33bda085f87ce847b52",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "19h45",
+      "championnat": "Primeira Liga - Portugal",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "home_team": "Rio Ave FC",
+      "away_team": "Benfica",
+      "event_id": "70331a1e2004af674f62c3517c3839c5",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "21h45",
+      "championnat": "Primeira Liga - Portugal",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "home_team": "Famalicão",
+      "away_team": "FC Porto",
+      "event_id": "31348cffd76312794d62f735906f8617",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "18h00",
+      "championnat": "Turkey Super League",
+      "sport_key": "soccer_turkey_super_league",
+      "home_team": "Trabzonspor",
+      "away_team": "Kocaelispor",
+      "event_id": "a05e3e42e31ae8552773d5590ecb1064",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    }
+  ],
+  "grosses_cotes": {
+    "combine": null,
+    "simples": []
+  },
+  "yesterday": {
+    "date": "2026-12-20",
+    "resolved": [],
+    "grosses_cotes": {
+      "combine": null,
+      "simples": []
+    },
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "win_rate": null
+  }
+}
