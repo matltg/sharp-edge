@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-26",
+  "type": "evening",
+  "generated_at": "2026-12-26T20:03:06+01:00",
+  "picks": [
+    {
+      "sport": "⚽ Football",
+      "heure": "21h00",
+      "championnat": "EPL",
+      "sport_key": "soccer_epl",
+      "home_team": "Newcastle United",
+      "away_team": "Manchester City",
+      "event_id": "ea74062cacb8d0c5b9267b578f2c63db",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "20h45",
+      "championnat": "Belgium First Div",
+      "sport_key": "soccer_belgium_first_div",
+      "home_team": "RAAL La Louvière",
+      "away_team": "SK Beveren",
+      "event_id": "4366dcf13c80682ab065f489f284e0a0",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "20h45",
+      "championnat": "Belgium First Div",
+      "sport_key": "soccer_belgium_first_div",
+      "home_team": "Standard Liege",
+      "away_team": "Union Saint-Gilloise",
+      "event_id": "569dbddc1d73b986d8446260d3da387e",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    }
+  ],
+  "grosses_cotes": {
+    "combine": null,
+    "simples": []
+  },
+  "yesterday": {
+    "date": "2026-12-25",
+    "resolved": [],
+    "grosses_cotes": {
+      "combine": null,
+      "simples": []
+    },
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "win_rate": null
+  }
+}
