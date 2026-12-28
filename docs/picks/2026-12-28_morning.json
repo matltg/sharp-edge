@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-28",
+  "type": "morning",
+  "generated_at": "2026-12-28T11:19:06+01:00",
+  "picks": [
+    {
+      "sport": "⚽ Football",
+      "heure": "19h00",
+      "championnat": "Primeira Liga - Portugal",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "home_team": "CS Maritimo",
+      "away_team": "Braga",
+      "event_id": "85f79b3f855635cf843b25a46139b0d8",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "19h45",
+      "championnat": "Primeira Liga - Portugal",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "home_team": "Gil Vicente",
+      "away_team": "Arouca",
+      "event_id": "c8d41176481689263151f32863984f04",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "21h45",
+      "championnat": "Primeira Liga - Portugal",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "home_team": "FC Porto",
+      "away_team": "Nacional",
+      "event_id": "fdb2a62776da25e9c6cfea171b08cec0",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    }
+  ],
+  "grosses_cotes": {
+    "combine": null,
+    "simples": []
+  },
+  "yesterday": {
+    "date": "2026-12-27",
+    "resolved": [],
+    "grosses_cotes": {
+      "combine": null,
+      "simples": []
+    },
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "win_rate": null
+  }
+}
