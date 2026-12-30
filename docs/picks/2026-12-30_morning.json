@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-30",
+  "type": "morning",
+  "generated_at": "2026-12-30T10:50:33+01:00",
+  "picks": [
+    {
+      "sport": "⚽ Football",
+      "heure": "20h30",
+      "championnat": "EPL",
+      "sport_key": "soccer_epl",
+      "home_team": "Fulham",
+      "away_team": "Arsenal",
+      "event_id": "dd26c58d8d16d61459d2f466db206ed5",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "20h30",
+      "championnat": "EPL",
+      "sport_key": "soccer_epl",
+      "home_team": "Crystal Palace",
+      "away_team": "Bournemouth",
+      "event_id": "614e16c3fea8e90c03ccb61f5f66eea7",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "20h30",
+      "championnat": "EPL",
+      "sport_key": "soccer_epl",
+      "home_team": "Coventry City",
+      "away_team": "Brentford",
+      "event_id": "59173e89b34c91bdb63264dfe7bc8d44",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "20h30",
+      "championnat": "EPL",
+      "sport_key": "soccer_epl",
+      "home_team": "Manchester United",
+      "away_team": "Sunderland",
+      "event_id": "f75d58e41afc77de7f5e1fbf892a579d",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "20h30",
+      "championnat": "EPL",
+      "sport_key": "soccer_epl",
+      "home_team": "Newcastle United",
+      "away_team": "Nottingham Forest",
+      "event_id": "7173e037440dfe4d2677523af25d7a9c",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "21h15",
+      "championnat": "EPL",
+      "sport_key": "soccer_epl",
+      "home_team": "Aston Villa",
+      "away_team": "Liverpool",
+      "event_id": "3a22512dccf13c475e6592e80fc898e3",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "21h15",
+      "championnat": "EPL",
+      "sport_key": "soccer_epl",
+      "home_team": "Ipswich Town",
+      "away_team": "Chelsea",
+      "event_id": "9c2249676e25040a6e28e430b8067ed3",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    },
+    {
+      "sport": "⚽ Football",
+      "heure": "21h15",
+      "championnat": "Primeira Liga - Portugal",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "home_team": "Estoril",
+      "away_team": "Alverca",
+      "event_id": "9d9180226dc7290c9f2031a598678ed0",
+      "paris": [],
+      "etoiles": null,
+      "proba": null
+    }
+  ],
+  "grosses_cotes": {
+    "combine": null,
+    "simples": []
+  },
+  "yesterday": {
+    "date": "2026-12-29",
+    "resolved": [],
+    "grosses_cotes": {
+      "combine": null,
+      "simples": []
+    },
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "win_rate": null
+  }
+}
